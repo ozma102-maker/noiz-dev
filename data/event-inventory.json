@@ -1,6 +1,6 @@
 {
   "site": "NOIZ",
-  "updated_at": "2026-11-30T16:01:35+09:00",
+  "updated_at": "2026-12-02T00:00:13+09:00",
   "mode": "inventory",
   "items": [
     {
@@ -352,9 +352,9 @@
       "end": "2026-12-06",
       "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=32416",
       "sourceName": "ARTMAP",
-      "summary": "국립현대미술관 서울관에서 '올해의 작가상 2026' 전시를 개최합니다.",
-      "notes": "단일 전시 이벤트이며, 공식 정보 페이지입니다.",
-      "lastSeen": "2026-11-30T16:01:43+09:00",
+      "summary": "국립현대미술관 서울관에서 열리는 '올해의 작가상 2026' 전시를 관람할 수 있습니다.",
+      "notes": "단일 전시 이벤트이며, 공식 페이지로 보입니다. 제목이 구체적이고 날짜 정보가 있습니다.",
+      "lastSeen": "2026-12-02T00:00:24+09:00",
       "seed": false
     },
     {
@@ -397,9 +397,9 @@
       "end": "2026-12-06",
       "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=32417",
       "sourceName": "ARTMAP",
-      "summary": "뮤지엄산에서 이배 작가의 개인전 'En attendant: 기다리며'를 개최합니다.",
-      "notes": "단일 전시 이벤트이며, 공식 정보 페이지입니다.",
-      "lastSeen": "2026-11-30T16:01:43+09:00",
+      "summary": "뮤지엄산에서 열리는 이배 작가의 개인전 'En attendant: 기다리며'를 관람할 수 있습니다.",
+      "notes": "단일 전시 이벤트이며, 공식 페이지로 보입니다. 제목이 구체적이고 날짜 정보가 있습니다.",
+      "lastSeen": "2026-12-02T00:00:24+09:00",
       "seed": false
     },
     {
@@ -641,9 +641,9 @@
       "end": "2026-12-27",
       "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=32415",
       "sourceName": "ARTMAP",
-      "summary": "카우스의 '친구, 그리고 이웃' 전시를 스페이스K/서울에서 개최합니다.",
-      "notes": "단일 전시 이벤트이며, 공식 정보 페이지입니다. 날짜는 불명확하나 이벤트성이 강합니다.",
-      "lastSeen": "2026-11-30T16:01:43+09:00",
+      "summary": "카우스의 '친구, 그리고 이웃' 전시를 스페이스K/서울에서 경험할 수 있습니다.",
+      "notes": "단일 전시 이벤트이며, 제목이 구체적입니다. 날짜 정보는 없으나 이벤트성이 강합니다.",
+      "lastSeen": "2026-12-02T00:00:24+09:00",
       "seed": false
     },
     {
@@ -686,9 +686,9 @@
       "end": "2026-12-31",
       "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=32412",
       "sourceName": "ARTMAP",
-      "summary": "닻프레스 다크룸에서 '사라짐을 보는 기술' 전시를 개최합니다.",
-      "notes": "단일 전시 이벤트이며, 공식 정보 페이지입니다.",
-      "lastSeen": "2026-11-30T16:01:43+09:00",
+      "summary": "닻프레스 다크룸에서 '사라짐을 보는 기술' 전시를 경험할 수 있습니다.",
+      "notes": "단일 전시 이벤트이며, 공식 페이지로 보입니다. 제목이 구체적이고 날짜 정보가 있습니다.",
+      "lastSeen": "2026-12-02T00:00:24+09:00",
       "seed": false
     },
     {
@@ -1226,9 +1226,9 @@
       "end": "2027-03-01",
       "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=32127",
       "sourceName": "ARTMAP",
-      "summary": "수원시립미술관에서 2026 소장품전 '블랑 블랙 파노라마'를 개최합니다.",
-      "notes": "단일 전시 이벤트이며, 공식 정보 페이지입니다. 날짜는 불명확하나 이벤트성이 강합니다.",
-      "lastSeen": "2026-11-30T16:01:43+09:00",
+      "summary": "수원시립미술관에서 열리는 2026 소장품전 '블랑 블랙 파노라마'를 관람할 수 있습니다.",
+      "notes": "단일 전시 이벤트이며, 제목이 구체적입니다. 날짜 정보는 없으나 이벤트성이 강합니다.",
+      "lastSeen": "2026-12-02T00:00:24+09:00",
       "seed": false
     },
     {
@@ -1548,9 +1548,9 @@
       "end": "2027-05-16",
       "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=32398",
       "sourceName": "ARTMAP",
-      "summary": "서울시립미술관 북서울관에서 '권병준: 내 마음속에 너는' 전시를 개최합니다.",
-      "notes": "단일 전시 이벤트이며, 공식 정보 페이지입니다.",
-      "lastSeen": "2026-11-30T16:01:43+09:00",
+      "summary": "서울시립미술관 북서울관에서 권병준 작가의 '내 마음속에 너는' 전시를 경험할 수 있습니다.",
+      "notes": "단일 전시 이벤트이며, 공식 페이지로 보입니다. 제목이 구체적이고 날짜 정보가 있습니다.",
+      "lastSeen": "2026-12-02T00:00:24+09:00",
       "seed": false
     },
     {
@@ -1621,9 +1621,9 @@
       "end": "2027-05-30",
       "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=28215",
       "sourceName": "ARTMAP",
-      "summary": "국립중앙박물관에서 '그리스가 로마에게, 로마가 그리스에게' 전시를 개최합니다.",
-      "notes": "단일 전시 이벤트이며, 공식 정보 페이지입니다.",
-      "lastSeen": "2026-11-30T16:01:43+09:00",
+      "summary": "국립중앙박물관에서 '그리스가 로마에게, 로마가 그리스에게' 전시를 관람할 수 있습니다.",
+      "notes": "단일 전시 이벤트이며, 공식 페이지로 보입니다. 제목이 구체적이고 날짜 정보가 있습니다.",
+      "lastSeen": "2026-12-02T00:00:24+09:00",
       "seed": false
     },
     {
@@ -1666,9 +1666,9 @@
       "end": "2027-10-31",
       "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=32414",
       "sourceName": "ARTMAP",
-      "summary": "국립현대미술관 과천관에서 40주년 기념 프로젝트 '빛의 상상들'을 개최합니다.",
-      "notes": "단일 전시 이벤트이며, 공식 정보 페이지입니다.",
-      "lastSeen": "2026-11-30T16:01:43+09:00",
+      "summary": "국립현대미술관 과천관 40주년 기념 프로젝트 '빛의 상상들' 전시를 경험할 수 있습니다.",
+      "notes": "단일 전시 이벤트이며, 공식 페이지로 보입니다. 제목이 구체적이고 날짜 정보가 있습니다.",
+      "lastSeen": "2026-12-02T00:00:24+09:00",
       "seed": false
     },
     {
@@ -1694,7 +1694,7 @@
       "sourceName": "Popga Magazine",
       "summary": "서울/수도권에서 진행되는 팝업/브랜드 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -1707,7 +1707,7 @@
       "sourceName": "Popga Magazine",
       "summary": "서울/수도권에서 진행되는 팝업/브랜드 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -1785,7 +1785,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "중구에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -1837,7 +1837,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "중구에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -1863,7 +1863,7 @@
       "sourceName": "GroundSeesaw",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -1889,7 +1889,7 @@
       "sourceName": "Popply",
       "summary": "서울/수도권에서 진행되는 팝업/브랜드 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -1915,7 +1915,7 @@
       "sourceName": "MMCA Exhibitions",
       "summary": "국립현대미술관에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-08T14:09:41+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -1954,7 +1954,7 @@
       "sourceName": "Popply",
       "summary": "서울/수도권에서 진행되는 팝업/브랜드 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -2019,7 +2019,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "종로에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -2071,7 +2071,7 @@
       "sourceName": "MMCA Exhibitions",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-08T14:09:41+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -2097,7 +2097,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "용산에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -2149,7 +2149,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -2162,7 +2162,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "용산에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -2306,7 +2306,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "중구에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -2358,7 +2358,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "삼청에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -2371,7 +2371,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -2384,7 +2384,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울시립미술관에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -2418,12 +2418,12 @@
       "venue": "서울시립미술관",
       "area": "서울/수도권",
       "region": "서울/수도권",
-      "category": "exhibition_culture",
+      "category": "popup_brand",
       "officialUrl": "https://popga.co.kr/content/magazine/496",
       "sourceName": "Popga Magazine",
-      "summary": "서울시립미술관에서 열리는 린 허쉬만 리슨의 '나의 [나]들' 전시 정보를 제공합니다.",
-      "notes": "구체적인 전시명과 장소가 명시되어 있습니다.",
-      "lastSeen": "2026-11-25T16:39:22+09:00",
+      "summary": "서울시립미술관에서 진행되는 팝업/브랜드 경험 후보.",
+      "notes": "local fallback judgement",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -2459,11 +2459,11 @@
       "region": "성수",
       "category": "popup_brand",
       "start": "2026-11-06",
-      "officialUrl": "https://popga.co.kr/content/magazine/524",
+      "officialUrl": "https://popga.co.kr/content/magazine/601",
       "sourceName": "Popga Magazine",
       "summary": "성수에서 진행되는 팝업/브랜드 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -2503,6 +2503,19 @@
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
       "lastSeen": "2026-11-14T14:34:31+09:00",
+      "seed": false
+    },
+    {
+      "title": "모던 아트의 탄생 쿤스트하우스 취리히 소장품 특별전 국립중앙박물관 ~27.04.18",
+      "venue": "서울/수도권",
+      "area": "서울/수도권",
+      "region": "서울/수도권",
+      "category": "exhibition_culture",
+      "officialUrl": "https://naver.me/FQVGsQZy",
+      "sourceName": "Ddoing Exhibition Schedule",
+      "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
+      "notes": "local fallback judgement",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -2580,7 +2593,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -2697,7 +2710,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -2723,7 +2736,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -2766,6 +2779,19 @@
       "seed": false
     },
     {
+      "title": "샤갈: 너머의 여정 퐁피두센터 한화 ~27.03.28",
+      "venue": "서울/수도권",
+      "area": "서울/수도권",
+      "region": "서울/수도권",
+      "category": "exhibition_culture",
+      "officialUrl": "https://naver.me/GJZXbhVN",
+      "sourceName": "Ddoing Exhibition Schedule",
+      "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
+      "notes": "local fallback judgement",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "seed": false
+    },
+    {
       "title": "서도호 개인전 (예정) 국립현대미술관",
       "venue": "국립현대미술관",
       "area": "서울/수도권",
@@ -2788,7 +2814,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "국립현대미술관에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -2801,7 +2827,7 @@
       "sourceName": "Popga Magazine",
       "summary": "성수에서 진행되는 팝업/브랜드 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -2918,7 +2944,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -2944,7 +2970,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "강남에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -3035,7 +3061,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -3048,7 +3074,7 @@
       "sourceName": "MMCA Exhibitions",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-08T14:09:41+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -3087,7 +3113,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -3321,7 +3347,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -3438,7 +3464,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "종로에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -3477,7 +3503,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -3529,7 +3555,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -3542,7 +3568,7 @@
       "sourceName": "MMCA Exhibitions",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-08T14:09:41+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -3555,7 +3581,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -3599,15 +3625,15 @@
     },
     {
       "title": "정음: 소리의 여정 (무료입장) 오디움 박물관",
-      "venue": "오디움 박물관",
+      "venue": "서울/수도권",
       "area": "서울/수도권",
       "region": "서울/수도권",
       "category": "exhibition_culture",
       "officialUrl": "https://www.audeum.org/booking",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "오디움 박물관에서 열리는 '정음: 소리의 여정' 전시 정보를 제공합니다.",
-      "notes": "구체적인 전시명과 장소가 명시되어 있으며, 단일 이벤트성이 강합니다.",
-      "lastSeen": "2026-11-25T16:39:22+09:00",
+      "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
+      "notes": "local fallback judgement",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -3634,6 +3660,19 @@
       "summary": "더현대 서울에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
       "lastSeen": "2026-11-20T15:22:14+09:00",
+      "seed": false
+    },
+    {
+      "title": "조르조 모란디 개인전 더현대 서울(영등포) ~27.03.01",
+      "venue": "더현대 서울",
+      "area": "서울/수도권",
+      "region": "서울/수도권",
+      "category": "exhibition_culture",
+      "officialUrl": "https://booking.naver.com/booking/5/bizes/1723507",
+      "sourceName": "Ddoing Exhibition Schedule",
+      "summary": "더현대 서울에서 진행되는 전시/문화 경험 후보.",
+      "notes": "local fallback judgement",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -3698,7 +3737,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "국립현대미술관에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -3711,7 +3750,7 @@
       "sourceName": "Popply",
       "summary": "서울/수도권에서 진행되는 팝업/브랜드 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -3818,7 +3857,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -3887,6 +3926,19 @@
       "seed": false
     },
     {
+      "title": "크리스마스 빌리지·크리스마스 마켓 2026 | 부산 예약·가격, 롯데타운·광화문 마켓 일정 전시·공연·축제 2026.10.27",
+      "venue": "서울/수도권",
+      "area": "서울/수도권",
+      "region": "서울/수도권",
+      "category": "popup_brand",
+      "officialUrl": "https://popga.co.kr/content/magazine/506",
+      "sourceName": "Popga Magazine",
+      "summary": "서울/수도권에서 진행되는 팝업/브랜드 경험 후보.",
+      "notes": "local fallback judgement",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "seed": false
+    },
+    {
       "title": "파리 보이지 않는 파리 사진전 성곡미술관(종로구) ~26.07.26",
       "venue": "종로",
       "area": "종로",
@@ -3909,7 +3961,7 @@
       "sourceName": "Popply",
       "summary": "서울/수도권에서 진행되는 팝업/브랜드 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -3961,7 +4013,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "그라운드시소에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -4017,6 +4069,19 @@
       "seed": false
     },
     {
+      "title": "한국근현대미술거장 특별기획전 (무료입장) 더 갤러리 호수(송파구) ~27.01.31",
+      "venue": "송파",
+      "area": "송파",
+      "region": "송파",
+      "category": "exhibition_culture",
+      "officialUrl": "https://naver.me/xKERlzLC",
+      "sourceName": "Ddoing Exhibition Schedule",
+      "summary": "송파에서 진행되는 전시/문화 경험 후보.",
+      "notes": "local fallback judgement",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "seed": false
+    },
+    {
       "title": "할 수 있는 자가 구하라 (무료입장) 갤러리 현대(종로구) ~26.07.26",
       "venue": "종로",
       "area": "종로",
@@ -4052,7 +4117,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "국립현대미술관에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-20T15:22:14+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
@@ -4065,7 +4130,7 @@
       "sourceName": "MMCA Exhibitions",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-11-08T14:09:41+09:00",
+      "lastSeen": "2026-12-02T00:00:29+09:00",
       "seed": false
     },
     {
