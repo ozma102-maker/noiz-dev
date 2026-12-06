@@ -1,50 +1,8 @@
 {
   "site": "NOIZ",
-  "updated_at": "2026-12-05T15:44:32+09:00",
+  "updated_at": "2026-12-06T15:32:07+09:00",
   "mode": "inventory",
   "items": [
-    {
-      "title": "에밀 우르바넥 개인전",
-      "venue": "디스위켄드룸(한남동)",
-      "area": "한남",
-      "region": "한남",
-      "category": "exhibition_culture",
-      "end": "2026-11-21",
-      "officialUrl": "https://naver.me/xv35zMK0",
-      "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "디스위켄드룸에서 열리는 에밀 우르바넥 개인전 정보입니다.",
-      "notes": "단일 전시회이며, 공식 페이지 또는 정보 페이지 후보로 제목이 구체적입니다.",
-      "lastSeen": "2026-11-22T14:46:20+09:00",
-      "seed": false
-    },
-    {
-      "title": "이정윤: 노래하는 집",
-      "venue": "김중업 건축문화의 집(성북구)",
-      "area": "서울/수도권",
-      "region": "서울/수도권",
-      "category": "exhibition_culture",
-      "end": "2026-11-21",
-      "officialUrl": "https://naver.me/5eUjkvy5",
-      "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "김중업 건축문화의 집에서 열리는 이정윤 작가의 전시 정보입니다.",
-      "notes": "단일 전시회이며, 공식 페이지 또는 정보 페이지 후보로 제목이 구체적입니다.",
-      "lastSeen": "2026-11-22T14:46:20+09:00",
-      "seed": false
-    },
-    {
-      "title": "이정윤: 노래하는 집 (무료입장)",
-      "venue": "김중업 건축문화의 집",
-      "area": "성북구",
-      "region": "성북구",
-      "category": "exhibition_culture",
-      "end": "2026-11-21",
-      "officialUrl": "https://naver.me/5eUjkvy5",
-      "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "이정윤 작가의 '노래하는 집' 전시를 무료로 관람할 수 있습니다.",
-      "notes": "단일 전시 정보이며, 제목이 구체적이고 종료일 정보가 있음",
-      "lastSeen": "2026-09-08T12:43:33+09:00",
-      "seed": false
-    },
     {
       "title": "기술의 저변: 경계에 선 장면들",
       "venue": "서울시립미술관 서소문본관",
@@ -352,7 +310,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울시립미술관에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -397,7 +355,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울시립미술관에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -683,7 +641,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울시립미술관에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -728,7 +686,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울시립미술관에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -1366,7 +1324,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울시립미술관에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -1744,7 +1702,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울시립미술관에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -1831,7 +1789,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울시립미술관에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -1876,7 +1834,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울시립미술관에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -1902,7 +1860,7 @@
       "sourceName": "Popga Magazine",
       "summary": "서울/수도권에서 진행되는 팝업/브랜드 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -1915,7 +1873,7 @@
       "sourceName": "Popga Magazine",
       "summary": "서울/수도권에서 진행되는 팝업/브랜드 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -1954,7 +1912,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -1993,7 +1951,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "중구에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -2019,7 +1977,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -2032,7 +1990,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -2045,7 +2003,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "중구에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -2058,7 +2016,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -2071,7 +2029,7 @@
       "sourceName": "GroundSeesaw",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -2084,7 +2042,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -2097,7 +2055,7 @@
       "sourceName": "Popply",
       "summary": "서울/수도권에서 진행되는 팝업/브랜드 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -2123,7 +2081,7 @@
       "sourceName": "MMCA Exhibitions",
       "summary": "국립현대미술관에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -2136,7 +2094,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -2162,7 +2120,7 @@
       "sourceName": "Popply",
       "summary": "서울/수도권에서 진행되는 팝업/브랜드 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -2227,7 +2185,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "종로에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -2240,7 +2198,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -2253,7 +2211,7 @@
       "sourceName": "MMCA Exhibitions",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -2266,7 +2224,7 @@
       "sourceName": "MMCA Exhibitions",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -2279,7 +2237,7 @@
       "sourceName": "MMCA Exhibitions",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -2305,7 +2263,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "용산에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -2318,7 +2276,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -2331,7 +2289,7 @@
       "sourceName": "MMCA Exhibitions",
       "summary": "국립현대미술관에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -2357,7 +2315,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -2370,7 +2328,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "용산에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -2448,7 +2406,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -2514,7 +2472,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "중구에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -2540,7 +2498,7 @@
       "sourceName": "MMCA Exhibitions",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -2566,7 +2524,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "삼청에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -2579,7 +2537,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -2592,7 +2550,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울시립미술관에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -2631,7 +2589,7 @@
       "sourceName": "Popga Magazine",
       "summary": "서울시립미술관에서 진행되는 팝업/브랜드 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -2671,7 +2629,7 @@
       "sourceName": "Popga Magazine",
       "summary": "성수에서 진행되는 팝업/브랜드 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -2710,7 +2668,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -2723,7 +2681,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -2736,7 +2694,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -2749,7 +2707,7 @@
       "sourceName": "MMCA Exhibitions",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -2762,7 +2720,7 @@
       "sourceName": "MMCA Exhibitions",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -2801,7 +2759,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -2918,7 +2876,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -2944,7 +2902,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -2970,7 +2928,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -2996,7 +2954,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -3022,7 +2980,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "국립현대미술관에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -3035,7 +2993,7 @@
       "sourceName": "Popga Magazine",
       "summary": "성수에서 진행되는 팝업/브랜드 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -3152,7 +3110,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -3178,7 +3136,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "강남에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -3230,7 +3188,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -3269,7 +3227,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -3282,7 +3240,7 @@
       "sourceName": "MMCA Exhibitions",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -3321,7 +3279,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -3334,7 +3292,7 @@
       "sourceName": "MMCA Exhibitions",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -3347,7 +3305,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -3555,7 +3513,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -3620,7 +3578,7 @@
       "sourceName": "MMCA Exhibitions",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -3672,7 +3630,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "종로에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -3711,7 +3669,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -3750,7 +3708,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -3763,7 +3721,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -3776,7 +3734,7 @@
       "sourceName": "MMCA Exhibitions",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -3789,7 +3747,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -3833,15 +3791,15 @@
     },
     {
       "title": "정음: 소리의 여정 (무료입장) 오디움 박물관",
-      "venue": "오디움 박물관",
+      "venue": "서울/수도권",
       "area": "서울/수도권",
       "region": "서울/수도권",
       "category": "exhibition_culture",
       "officialUrl": "https://www.audeum.org/booking",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "오디움 박물관에서 열리는 '정음: 소리의 여정' 전시입니다.",
-      "notes": "단일 전시회이며, 종료일은 불명확하나 이벤트성이 강합니다.",
-      "lastSeen": "2026-12-05T15:44:40+09:00",
+      "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
+      "notes": "local fallback judgement",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -3880,7 +3838,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "더현대 서울에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -3945,7 +3903,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "국립현대미술관에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -3958,7 +3916,7 @@
       "sourceName": "Popply",
       "summary": "서울/수도권에서 진행되는 팝업/브랜드 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -4065,7 +4023,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -4078,7 +4036,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
@@ -4143,7 +4101,7 @@
       "sourceName": "Popga Magazine",
       "summary": "서울/수도권에서 진행되는 팝업/브랜드 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -4169,7 +4127,7 @@
       "sourceName": "Popply",
       "summary": "서울/수도권에서 진행되는 팝업/브랜드 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -4221,7 +4179,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "그라운드시소에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -4286,7 +4244,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "송파에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -4325,7 +4283,7 @@
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "국립현대미술관에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -4338,7 +4296,7 @@
       "sourceName": "MMCA Exhibitions",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-02T00:00:29+09:00",
+      "lastSeen": "2026-12-06T15:32:29+09:00",
       "seed": false
     },
     {
@@ -4351,7 +4309,7 @@
       "sourceName": "ARTMAP",
       "summary": "서울/수도권에서 진행되는 전시/문화 경험 후보.",
       "notes": "local fallback judgement",
-      "lastSeen": "2026-12-05T15:45:04+09:00",
+      "lastSeen": "2026-12-06T15:32:30+09:00",
       "seed": false
     },
     {
