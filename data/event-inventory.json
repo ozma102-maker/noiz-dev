@@ -1,36 +1,8 @@
 {
   "site": "NOIZ",
-  "updated_at": "2026-12-11T23:11:59+09:00",
+  "updated_at": "2026-12-12T23:05:45+09:00",
   "mode": "inventory",
   "items": [
-    {
-      "title": "이예림: 집, 또 다른 집",
-      "venue": "하우스갤러리2303",
-      "area": "서울/수도권",
-      "region": "서울/수도권",
-      "category": "exhibition_culture",
-      "end": "2026-11-27",
-      "officialUrl": "https://www.instagram.com/housegallery_2303?rpxt=dDJ5NnJ6cnNucG5s",
-      "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "하우스갤러리2303에서 열리는 이예림 작가의 전시입니다.",
-      "notes": "단일 전시회 정보로, 종료일이 명시되어 있어 이벤트성이 강합니다.",
-      "lastSeen": "2026-11-24T18:00:26+09:00",
-      "seed": false
-    },
-    {
-      "title": "이예림: 집, 또 다른 집 (무료입장)하우스갤러리2303",
-      "venue": "하우스갤러리2303",
-      "area": "서울/수도권",
-      "region": "서울/수도권",
-      "category": "exhibition_culture",
-      "end": "2026-11-27",
-      "officialUrl": "https://www.instagram.com/housegallery_2303?rpxt=dDJ5NnJ6cnNucG5s",
-      "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "하우스갤러리2303에서 열리는 이예림 작가의 '집, 또 다른 집' 전시 정보를 제공합니다.",
-      "notes": "구체적인 전시명과 장소, 종료일이 명시되어 있습니다.",
-      "lastSeen": "2026-11-25T16:39:22+09:00",
-      "seed": false
-    },
     {
       "title": "최만린·박병욱 《집: 두 조각가를 잇다》",
       "venue": "최만린미술관",
@@ -401,6 +373,21 @@
       "seed": false
     },
     {
+      "title": "《상설전시》",
+      "venue": "대구간송미술관/대구",
+      "area": "서울/수도권",
+      "region": "서울/수도권",
+      "category": "exhibition_culture",
+      "start": "2026-05-28",
+      "end": "2026-12-13",
+      "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=32400",
+      "sourceName": "ARTMAP",
+      "summary": "대구간송미술관의 상설 전시입니다.",
+      "notes": "단일 전시 이벤트이며, 제목과 날짜, 장소가 명확합니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
+      "seed": false
+    },
+    {
       "title": "《상설전시》 대구간송미술관/대구",
       "venue": "대구간송미술관",
       "area": "서울/수도권",
@@ -425,9 +412,9 @@
       "end": "2026-12-16",
       "officialUrl": "https://popga.co.kr/content/magazine/675",
       "sourceName": "Popga Magazine",
-      "summary": "더현대 서울에서 열리는 신인감독 김연경2 팝업에서 다양한 체험과 상품을 만나볼 수 있습니다.",
-      "notes": "단일 팝업 스토어이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "더현대 서울에서 열리는 신인감독 김연경2 팝업에서 예약, 현장 대기, 체험 등을 할 수 있습니다.",
+      "notes": "단일 팝업 스토어이며, 제목이 구체적입니다. 날짜 정보가 일부 포함되어 있습니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -438,11 +425,11 @@
       "category": "exhibition_culture",
       "start": "2026-08-13",
       "end": "2026-12-27",
-      "officialUrl": "https://booking.naver.com/booking/12/bizes/1701536/items/7880074?n_ad=nad-a001-04-000000557642363&n_ad_group=grp-a001-04-000000069785085&n_ad_group_type=5&n_campaign_type=4&n_contract=tct-a001-04-000000001319730&n_keyword=%EA%B2%8C%EC%98%A4%EB%A5%B4%EA%B7",
+      "officialUrl": "https://ddoing.co.kr/세화미술관 서울 종로구 새문안로 68 2층 https://naver.me/xtWQ0vR9",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "종로구 세화 미술관에서 게오르그 바젤리츠의 작품을 전시합니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "세화 미술관에서 게오르그 바젤리츠 전시를 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -527,9 +514,9 @@
       "end": "2026-12-27",
       "officialUrl": "https://naver.me/5z5ifJUw",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "용산구 리움미술관에서 열리는 구정아 개인전을 관람할 수 있습니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "리움미술관에서 구정아 개인전을 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -570,8 +557,8 @@
       "officialUrl": "https://naver.me/GQ1MsDbA",
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "호암미술관에서 '방이있고 모든 라디오가 각기 다른 주파수를 향하고 있다' 전시를 개최합니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -589,21 +576,6 @@
       "seed": false
     },
     {
-      "title": "카우스 <친구, 그리고 이웃 FRIENDS AND NEIGHBORS>",
-      "venue": "스페이스K 서울",
-      "area": "서울/수도권",
-      "region": "서울/수도권",
-      "category": "exhibition_culture",
-      "officialUrl": "https://naver.me/5KbGBiCv",
-      "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "강서구 스페이스K 서울에서 카우스의 '친구, 그리고 이웃' 전시를 관람할 수 있습니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
-      "seed": false,
-      "start": "2026-07-23",
-      "end": "2026-12-27"
-    },
-    {
       "title": "카우스 <친구, 그리고 이웃 FRIENDS AND NEIGHBORS> 스페이스K 서울(강서구)",
       "venue": "스페이스K 서울",
       "area": "서울/수도권",
@@ -616,6 +588,21 @@
       "notes": "구체적인 전시명과 장소, 종료일이 명시되어 있습니다.",
       "lastSeen": "2026-11-25T16:39:22+09:00",
       "seed": false
+    },
+    {
+      "title": "카우스 《친구, 그리고 이웃 FRIENDS AND NEIGHBORS》",
+      "venue": "스페이스K/서울",
+      "area": "서울/수도권",
+      "region": "서울/수도권",
+      "category": "exhibition_culture",
+      "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=32415",
+      "sourceName": "ARTMAP",
+      "summary": "스페이스K 서울에서 열리는 카우스 개인전 '친구, 그리고 이웃' 전시입니다.",
+      "notes": "단일 전시 이벤트이며, 제목과 장소가 명확합니다. 날짜는 텍스트에 포함되어 있으나 JSON 필드에 명확히 분리되지 않아 빈 문자열로 처리합니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
+      "seed": false,
+      "start": "2026-07-23",
+      "end": "2026-12-27"
     },
     {
       "title": "카우스 《친구, 그리고 이웃 FRIENDS AND NEIGHBORS》 스페이스K/서울",
@@ -642,9 +629,9 @@
       "end": "2026-12-31",
       "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=32412",
       "sourceName": "ARTMAP",
-      "summary": "닻프레스 다크룸에서 '사라짐을 보는 기술' 전시를 개최합니다.",
-      "notes": "단일 전시 이벤트이며, 공식 정보 페이지입니다.",
-      "lastSeen": "2026-11-29T15:21:44+09:00",
+      "summary": "닻프레스 다크룸에서 열리는 '사라짐을 보는 기술' 전시입니다.",
+      "notes": "단일 전시 이벤트이며, 제목과 날짜, 장소가 명확합니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -686,9 +673,9 @@
       "end": "2026-12-31",
       "officialUrl": "https://naver.me/GTnELf3v",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "국립세종수목원에서 앙리 마티스의 '오색 정원' 전시를 선보입니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "국립세종수목원에서 '앙리 마티스가 그린 오색 정원' 전시를 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -728,9 +715,9 @@
       "end": "2026-12-31",
       "officialUrl": "https://m.booking.naver.com/booking/12/bizes/326379/items/7223299?area=ple&fbclid=PAVERFWAO3d2NleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAadTVGM3kf22SCJ3pc1TaTlKFKkvjeEHv00LNmYfTTsGyt-zTt69Y27ycOre1g_aem_5-HcC22AYsrtbysxTRX-vA&lang=ko&startDate",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "제주시 전이수 갤러리에서 전이수 작가의 '우리 함께' 전시를 개최합니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "전이수 갤러리에서 '전이수: 우리 함께' 전시를 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -790,6 +777,20 @@
       "seed": false
     },
     {
+      "title": "장자크 상페: 세상을 그린 시선",
+      "venue": "마이아트뮤지엄 원그로브",
+      "area": "서울/수도권",
+      "region": "서울/수도권",
+      "category": "exhibition_culture",
+      "end": "2027-01-03",
+      "officialUrl": "https://naver.me/xCt1pDNu",
+      "sourceName": "Ddoing Exhibition Schedule",
+      "summary": "마이아트뮤지엄 원그로브에서 '장자크 상페: 세상을 그린 시선' 전시를 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
+      "seed": false
+    },
+    {
       "title": "해외명작: 수련과 샹들리에",
       "venue": "국립현대미술관 과천",
       "area": "서울/수도권",
@@ -798,9 +799,9 @@
       "end": "2027-01-03",
       "officialUrl": "https://naver.me/GFB1lVe8",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "국립현대미술관 과천에서 '수련과 샹들리에' 해외 명작 전시를 선보입니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "국립현대미술관 과천에서 '해외명작: 수련과 샹들리에' 전시를 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -840,9 +841,9 @@
       "end": "2027-01-09",
       "officialUrl": "https://naver.me/GDa6Dsgm",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "강남구 글로벌세아 아트스페이스에서 '시대의 초상' 전시를 개최합니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "글로벌세아 아트스페이스에서 '시대의 초상' 전시를 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -883,9 +884,9 @@
       "end": "2027-01-20",
       "officialUrl": "https://naver.me/GJTngOA1",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "서초구 한가람디자인미술관에서 '스페인미술 500년' 전시를 개최합니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "한가람디자인미술관에서 '스페인미술 500년' 전시를 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -925,9 +926,9 @@
       "end": "2027-01-31",
       "officialUrl": "https://naver.me/xKERlzLC",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "송파구 더 갤러리 호수에서 '한국근현대미술거장 특별기획전'을 무료로 관람할 수 있습니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "더 갤러리 호수에서 '한국근현대미술거장 특별기획전'을 무료로 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -969,8 +970,8 @@
       "officialUrl": "https://naver.me/GDa2FKhZ",
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "국립현대미술관에서 서도호 개인전을 개최합니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -1003,6 +1004,20 @@
       "seed": false
     },
     {
+      "title": "다미앙 카반, 주진스: 유희의 시",
+      "venue": "갤러리그라프",
+      "area": "서울/수도권",
+      "region": "서울/수도권",
+      "category": "exhibition_culture",
+      "end": "2027-02-10",
+      "officialUrl": "https://naver.me/xtgpTF6n",
+      "sourceName": "Ddoing Exhibition Schedule",
+      "summary": "갤러리그라프에서 '다미앙 카반, 주진스: 유희의 시' 전시를 무료로 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
+      "seed": false
+    },
+    {
       "title": "그러나 우리는 아직도 이 바다 높은 물결 위에 있다: 1945-1953",
       "venue": "부산시립미술관",
       "area": "서울/수도권",
@@ -1012,8 +1027,8 @@
       "officialUrl": "https://naver.me/xAFcww5k",
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "부산시립미술관에서 '그러나 우리는 아직도 이 바다 높은 물결 위에 있다: 1945-1953' 전시를 개최합니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -1039,9 +1054,9 @@
       "end": "2027-02-14",
       "officialUrl": "https://naver.me/xdphSOjm",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "경기도 미술관에서 '사랑노동아시아하기' 전시를 무료로 관람할 수 있습니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "경기도 미술관에서 '사랑노동아시아하기' 전시를 무료로 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -1081,9 +1096,9 @@
       "end": "2027-02-14",
       "officialUrl": "https://naver.me/xdpG2xJC",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "대구미술에서 이영미 작가의 '더 이상은 말할 수 없다' 전시를 개최합니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "대구미술에서 '이영미: 더 이상은 말할 수 없다' 전시를 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -1095,9 +1110,9 @@
       "end": "2027-02-14",
       "officialUrl": "https://naver.me/FV75VYI4",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "부암동 석파정미술관에서 임직순 작가의 '내면의 세계를 그리고 싶다' 전시를 개최합니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "석파정미술관에서 '임직순: 내면의 세계를 그리고 싶다' 전시를 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -1137,9 +1152,9 @@
       "end": "2027-02-21",
       "officialUrl": "https://naver.me/FO9KZpn9",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "삼청 본관 뮤지엄한미에서 로저 발렌의 'Drawing meets Photography' 전시를 개최합니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "뮤지엄한미 삼청 본관에서 '로저 발렌:Drawing meets Photography' 전시를 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -1165,9 +1180,9 @@
       "end": "2027-02-21",
       "officialUrl": "https://naver.me/GPdQtB11",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "서울시립미술관 서소문 본관에서 린 허쉬만 리슨의 '나의 [나]들' 전시를 무료로 관람할 수 있습니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "서울시립미술관 서소문 본관에서 '린 허쉬만 리슨 : 나의 [나]들' 전시를 무료로 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -1193,9 +1208,9 @@
       "end": "2027-02-26",
       "officialUrl": "https://naver.me/xVBxnSJI",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "카이스트 미술관에서 류경채 작가의 '마음의 시' 전시를 무료로 관람할 수 있습니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "카이스트 미술관에서 '류경채: 마음의 시' 전시를 무료로 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -1236,9 +1251,9 @@
       "end": "2027-02-28",
       "officialUrl": "https://naver.me/GEXxGloU",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "중구 피크닉에서 데보라 터브빌의 '분위기' 전시를 개최합니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "피크닉에서 '데보라 터브빌: 분위기' 전시를 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -1294,9 +1309,9 @@
       "end": "2027-03-01",
       "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=32127",
       "sourceName": "ARTMAP",
-      "summary": "수원시립미술관에서 2026 소장품전 '블랑 블랙 파노라마'를 개최합니다.",
-      "notes": "단일 전시 이벤트이며, 공식 정보 페이지입니다. 날짜는 불명확하나 이벤트성이 강합니다.",
-      "lastSeen": "2026-11-29T15:21:44+09:00",
+      "summary": "수원시립아이파크미술관에서 열리는 2026 소장품전 '블랑 블랙 파노라마' 전시입니다.",
+      "notes": "단일 전시 이벤트이며, 제목과 장소가 명확합니다. 날짜는 텍스트에 포함되어 있으나 JSON 필드에 명확히 분리되지 않아 빈 문자열로 처리합니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -1339,9 +1354,9 @@
       "end": "2027-03-01",
       "officialUrl": "https://booking.naver.com/booking/5/bizes/1723507",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "영등포 더현대 서울에서 조르조 모란디 개인전을 개최합니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "더현대 서울에서 조르조 모란디 개인전을 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -1397,9 +1412,9 @@
       "end": "2027-03-01",
       "officialUrl": "https://naver.me/xwmqycQy",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "중구 그라운드시소 센트럴에서 표기식 사진전을 개최합니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "그라운드시소 센트럴에서 표기식 사진전을 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -1454,9 +1469,9 @@
       "end": "2027-03-07",
       "officialUrl": "https://naver.me/Fk7ZyvSd",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "서울공예박물관에서 '에퀴 녹스: 추분 춘분' 전시를 무료로 관람할 수 있습니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "서울공예박물관에서 '에퀴 녹스: 추분_춘분' 전시를 무료로 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -1484,8 +1499,8 @@
       "officialUrl": "https://naver.me/GFB1lVe8",
       "sourceName": "Ddoing Exhibition Schedule",
       "summary": "국립현대미술관 과천에서 '조지아 오키프와 미국 모더니즘' 전시를 개최합니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -1512,9 +1527,9 @@
       "end": "2027-03-28",
       "officialUrl": "https://naver.me/G386wkWC",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "중구 아트조선스페이스에서 '20세기 사진 거장전: 빛, 시간을 멈추다' 전시를 개최합니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "아트조선스페이스에서 '20세기 사진 거장전: 빛, 시간을 멈추다' 전시를 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -1569,9 +1584,9 @@
       "end": "2027-03-28",
       "officialUrl": "https://naver.me/GJZXbhVN",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "퐁피두센터 한화에서 샤갈의 '너머의 여정' 전시를 개최합니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "퐁피두센터 한화에서 '샤갈: 너머의 여정' 전시를 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -1604,6 +1619,21 @@
       "seed": false
     },
     {
+      "title": "류인 《이중성》",
+      "venue": "아라리오갤러리/천안",
+      "area": "서울/수도권",
+      "region": "서울/수도권",
+      "category": "exhibition_culture",
+      "start": "2026-04-14",
+      "end": "2027-04-11",
+      "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=32399",
+      "sourceName": "ARTMAP",
+      "summary": "아라리오갤러리 천안에서 열리는 류인 개인전 '이중성' 전시입니다.",
+      "notes": "단일 전시 이벤트이며, 제목과 날짜, 장소가 명확합니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
+      "seed": false
+    },
+    {
       "title": "류인 《이중성》 아라리오갤러리/천안",
       "venue": "아라리오갤러리/천안",
       "area": "서울/수도권",
@@ -1619,6 +1649,20 @@
       "seed": false
     },
     {
+      "title": "미라, 봉인 된 신",
+      "venue": "예술의전당 서예박물관",
+      "area": "서울/수도권",
+      "region": "서울/수도권",
+      "category": "exhibition_culture",
+      "end": "2027-04-11",
+      "officialUrl": "https://naver.me/GFB17nJb",
+      "sourceName": "Ddoing Exhibition Schedule",
+      "summary": "예술의전당 서예박물관에서 '미라, 봉인 된 신' 전시를 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
+      "seed": false
+    },
+    {
       "title": "모던 아트의 탄생 쿤스트하우스 취리히 소장품 특별전",
       "venue": "국립중앙박물관",
       "area": "서울/수도권",
@@ -1628,9 +1672,9 @@
       "end": "2027-04-18",
       "officialUrl": "https://naver.me/FQVGsQZy",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "국립중앙박물관에서 쿤스트하우스 취리히 소장품 특별전 '모던 아트의 탄생'을 개최합니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "국립중앙박물관에서 '모던 아트의 탄생_쿤스트하우스 취리히 소장품 특별전'을 개최합니다.",
+      "notes": "단일 전시회이며, 제목과 종료 날짜가 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -1687,9 +1731,9 @@
       "end": "2027-05-16",
       "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=32398",
       "sourceName": "ARTMAP",
-      "summary": "서울시립미술관 북서울관에서 '권병준: 내 마음속에 너는' 전시를 개최합니다.",
-      "notes": "단일 전시 이벤트이며, 공식 정보 페이지입니다.",
-      "lastSeen": "2026-11-29T15:21:44+09:00",
+      "summary": "서울시립미술관 북서울관에서 열리는 권병준 개인전 '내 마음속에 너는' 전시입니다.",
+      "notes": "단일 전시 이벤트이며, 제목과 날짜, 장소가 명확합니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -1724,16 +1768,16 @@
     },
     {
       "title": "그리스가 로마에게, 로마가 그리스에게",
-      "venue": "국립중앙박물관",
-      "area": "용산",
-      "region": "용산",
+      "venue": "국립중앙박물관/서울",
+      "area": "서울/수도권",
+      "region": "서울/수도권",
       "category": "exhibition_culture",
       "end": "2027-05-30",
-      "officialUrl": "https://naver.me/x67SWpC0",
-      "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "용산구 국립중앙박물관에서 '그리스가 로마에게, 로마가 그리스에게' 전시를 무료로 관람할 수 있습니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=28215",
+      "sourceName": "ARTMAP",
+      "summary": "국립중앙박물관에서 열리는 '그리스가 로마에게, 로마가 그리스에게' 전시입니다.",
+      "notes": "단일 전시 이벤트이며, 제목과 날짜, 장소가 명확합니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false,
       "start": "2023-06-15"
     },
@@ -1819,9 +1863,9 @@
       "end": "2027-10-31",
       "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=32414",
       "sourceName": "ARTMAP",
-      "summary": "국립현대미술관 과천관에서 40주년 기념 프로젝트 '빛의 상상들'을 개최합니다.",
-      "notes": "단일 전시 이벤트이며, 공식 정보 페이지입니다.",
-      "lastSeen": "2026-11-29T15:21:44+09:00",
+      "summary": "국립현대미술관 과천관 40주년 기념 프로젝트 '빛의 상상들' 전시입니다.",
+      "notes": "단일 전시 이벤트이며, 제목과 날짜, 장소가 명확합니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -2723,9 +2767,9 @@
       "start": "2026-12-11",
       "officialUrl": "https://popga.co.kr/content/magazine/645",
       "sourceName": "Popga Magazine",
-      "summary": "미라를 주제로 한 신비로운 전시를 관람할 수 있습니다.",
-      "notes": "단일 전시회이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "미라 전시를 통해 봉인된 신비로움을 경험할 수 있습니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 날짜는 불명확하나 단일 이벤트성이 강합니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -3062,8 +3106,8 @@
       "officialUrl": "https://popga.co.kr/content/magazine/658",
       "sourceName": "Popga Magazine",
       "summary": "성수에서 해리포터 특별전, 보물 트리, 디즈니 팝업 등 크리스마스 데이트 코스를 경험할 수 있습니다.",
-      "notes": "단일 지역의 여러 팝업을 묶었지만, '성수 크리스마스 데이트 코스'라는 구체적인 경험을 제시합니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "notes": "성수 지역의 여러 팝업을 모아놓은 것으로 보이나, 각 팝업은 단일 이벤트로 볼 수 있습니다. 제목이 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -3815,9 +3859,9 @@
       "category": "space_experience",
       "officialUrl": "https://www.audeum.org/booking",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "오디움 박물관에서 '정음: 소리의 여정' 전시를 무료로 관람할 수 있습니다.",
-      "notes": "단일 전시/체험 공간이며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "오디움 박물관에서 '정음: 소리의 여정' 전시를 무료로 체험할 수 있습니다.",
+      "notes": "단일 공간 경험이며, 제목이 구체적입니다. 날짜는 불명확하나 단일 이벤트성이 강합니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -4143,9 +4187,9 @@
       "category": "popup_brand",
       "officialUrl": "https://popga.co.kr/content/magazine/506",
       "sourceName": "Popga Magazine",
-      "summary": "부산, 롯데타운, 광화문 등에서 열리는 크리스마스 빌리지와 마켓을 즐길 수 있습니다.",
-      "notes": "단일 이벤트성이 강하며, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "부산, 롯데타운, 광화문 등에서 열리는 크리스마스 빌리지 및 마켓을 즐길 수 있습니다.",
+      "notes": "여러 장소에서 열리는 크리스마스 마켓을 모아놓은 것으로 보이나, 각 마켓은 단일 이벤트로 볼 수 있습니다. 제목이 구체적입니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -4345,16 +4389,16 @@
     },
     {
       "title": "향기로운 꽃은 늠름하게 핀다 팝업",
-      "venue": "용산",
+      "venue": "용산 아이파크몰",
       "area": "용산",
       "region": "용산",
       "category": "popup_brand",
       "start": "2026-12-02",
       "officialUrl": "https://popga.co.kr/content/magazine/651",
       "sourceName": "Popga Magazine",
-      "summary": "용산 아이파크몰에서 열리는 한국 최초 원화 팝업으로, 사전 예약 없이 현장 예약으로 운영됩니다.",
-      "notes": "단일 팝업 스토어이며, 제목이 구체적이고 시작 날짜가 명시되어 있습니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "summary": "용산 아이파크몰에서 열리는 한국 최초 원화 팝업으로, 사전예약 없이 대기 및 현장 예약으로 운영됩니다.",
+      "notes": "단일 팝업 스토어이며, 제목이 구체적입니다. 시작 날짜가 명확합니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
@@ -4392,8 +4436,8 @@
       "officialUrl": "https://popga.co.kr/content/magazine/628",
       "sourceName": "Popga Magazine",
       "summary": "국립발레단과 유니버설발레단의 호두까기인형 발레 공연을 관람할 수 있습니다.",
-      "notes": "단일 공연으로, 제목이 구체적입니다.",
-      "lastSeen": "2026-12-11T23:12:09+09:00",
+      "notes": "단일 공연으로, 제목이 구체적입니다. 날짜는 불명확하나 단일 이벤트성이 강합니다.",
+      "lastSeen": "2026-12-12T23:05:54+09:00",
       "seed": false
     },
     {
