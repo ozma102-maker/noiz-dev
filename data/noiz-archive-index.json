@@ -120,6 +120,11 @@
       "date": "2026-12-20",
       "label": "2026-12-20",
       "path": "data/archive/noiz-week-2026-12-20.json"
+    },
+    {
+      "date": "2026-12-27",
+      "label": "2026-12-27",
+      "path": "data/archive/noiz-week-2026-12-27.json"
     }
   ]
 }
