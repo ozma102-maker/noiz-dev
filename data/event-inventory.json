@@ -1,6 +1,6 @@
 {
   "site": "NOIZ",
-  "updated_at": "2027-01-01T14:54:28+09:00",
+  "updated_at": "2027-01-02T14:22:53+09:00",
   "mode": "inventory",
   "items": [
     {
@@ -386,9 +386,9 @@
       "end": "2027-01-03",
       "officialUrl": "https://naver.me/xCt1pDNu",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "마이아트뮤지엄 원그로브에서 열리는 장자크 상페 개인전 '세상을 그린 시선'을 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "마이아트뮤지엄에서 열리는 장자크 상페의 작품 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -400,9 +400,9 @@
       "end": "2027-01-03",
       "officialUrl": "https://naver.me/GFB1lVe8",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "국립현대미술관 과천에서 열리는 '수련과 샹들리에' 해외명작 전시를 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "국립현대미술관 과천에서 열리는 해외 명작 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -442,9 +442,9 @@
       "end": "2027-01-09",
       "officialUrl": "https://naver.me/GDa6Dsgm",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "글로벌세아 아트스페이스에서 열리는 '시대의 초상' 전시를 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "글로벌세아 아트스페이스에서 열리는 '시대의 초상' 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -484,9 +484,9 @@
       "end": "2027-01-10",
       "officialUrl": "https://naver.me/GUwqCcDy",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "인천 부평구 낮잠과 바람에서 열리는 나융 작가의 드로잉 전시를 무료로 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "인천 낮잠과 바람에서 열리는 나융 작가의 드로잉 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -498,9 +498,9 @@
       "end": "2027-01-20",
       "officialUrl": "https://naver.me/GJTngOA1",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "한가람디자인미술관에서 열리는 '스페인미술 500년' 전시를 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "한가람디자인미술관에서 열리는 스페인 미술 500년 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -540,9 +540,9 @@
       "end": "2027-01-31",
       "officialUrl": "https://naver.me/xKERlzLC",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "송파구 더 갤러리 호수에서 열리는 한국근현대미술거장 특별기획전을 무료로 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "송파 더 갤러리 호수에서 열리는 한국 근현대 미술 거장 특별 기획전입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -596,9 +596,9 @@
       "end": "2027-02-09",
       "officialUrl": "https://naver.me/GDa2FKhZ",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "국립현대미술관에서 열리는 서도호 개인전을 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "국립현대미술관에서 열리는 서도호 작가의 개인전입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -639,9 +639,9 @@
       "end": "2027-02-10",
       "officialUrl": "https://naver.me/xtgpTF6n",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "청담동 갤러리그라프에서 열리는 다미앙 카반, 주진스 작가의 '유희의 시' 전시를 무료로 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "청담동 갤러리그라프에서 열리는 다미앙 카반과 주진스의 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -667,9 +667,9 @@
       "end": "2027-02-14",
       "officialUrl": "https://naver.me/xAFcww5k",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "부산시립미술관에서 열리는 '1945-1953' 전시를 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "부산시립미술관에서 열리는 1945-1953년의 역사를 다루는 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -695,9 +695,9 @@
       "end": "2027-02-14",
       "officialUrl": "https://naver.me/xdphSOjm",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "경기도 미술관에서 열리는 '사랑노동아시아하기' 전시를 무료로 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "경기도 미술관에서 열리는 '사랑노동아시아하기' 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -751,9 +751,9 @@
       "end": "2027-02-14",
       "officialUrl": "https://naver.me/xdpG2xJC",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "대구미술에서 열리는 이영미 작가의 개인전 '더 이상은 말할 수 없다'를 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "대구미술에서 열리는 이영미 작가의 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -765,9 +765,9 @@
       "end": "2027-02-14",
       "officialUrl": "https://naver.me/FV75VYI4",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "부암동 석파정미술관에서 열리는 임직순 작가의 개인전 '내면의 세계를 그리고 싶다'를 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "부암동 석파정미술관에서 열리는 임직순 작가의 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -807,9 +807,9 @@
       "end": "2027-02-21",
       "officialUrl": "https://naver.me/FO9KZpn9",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "뮤지엄한미 삼청 본관에서 열리는 로저 발렌의 'Drawing meets Photography' 전시를 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "뮤지엄한미 삼청 본관에서 열리는 로저 발렌의 사진 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -835,9 +835,9 @@
       "end": "2027-02-21",
       "officialUrl": "https://naver.me/GPdQtB11",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "서울시립미술관 서소문 본관에서 열리는 린 허쉬만 리슨 작가의 '나의 [나]들' 전시를 무료로 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "서울시립미술관 서소문 본관에서 열리는 린 허쉬만 리슨의 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -877,9 +877,9 @@
       "end": "2027-02-26",
       "officialUrl": "https://naver.me/xVBxnSJI",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "대전 카이스트 미술관에서 열리는 류경채 작가의 '마음의 시' 전시를 무료로 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "카이스트 미술관에서 열리는 류경채 작가의 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -919,9 +919,9 @@
       "end": "2027-02-28",
       "officialUrl": "https://naver.me/GEXxGloU",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "중구 피크닉에서 열리는 데보라 터브빌 작가의 '분위기' 전시를 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "중구 피크닉에서 열리는 데보라 터브빌의 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -977,9 +977,9 @@
       "end": "2027-03-01",
       "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=32127",
       "sourceName": "ARTMAP",
-      "summary": "수원시립미술관에서 열리는 2026 소장품전《블랑 블랙 파노라마》를 경험할 수 있습니다.",
-      "notes": "This is a specific exhibition with a clear title, venue, and dates.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "수원시립미술관에서 열리는 2026 소장품전《블랑 블랙 파노라마》 전시입니다.",
+      "notes": "단일 전시 이벤트이며, 제목과 날짜, 장소가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -1021,9 +1021,9 @@
       "end": "2027-03-01",
       "officialUrl": "https://booking.naver.com/booking/5/bizes/1723507",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "영등포 더현대 서울에서 열리는 조르조 모란디 개인전을 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "더현대 서울에서 열리는 조르조 모란디 개인전입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -1078,9 +1078,9 @@
       "end": "2027-03-01",
       "officialUrl": "https://naver.me/xwmqycQy",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "중구 그라운드시소 센트럴에서 열리는 표기식 사진전을 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "중구 그라운드시소 센트럴에서 열리는 표기식 사진전입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -1136,9 +1136,9 @@
       "end": "2027-03-04",
       "officialUrl": "https://naver.me/5UTSoeWQ",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "마이아트뮤지엄 원그로브점에서 열리는 헌트 슬로넴 특별전 '헌토피아'를 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "마이아트뮤지엄에서 열리는 헌트 슬로넴 특별전입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적이고 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -1150,9 +1150,9 @@
       "end": "2027-03-07",
       "officialUrl": "https://naver.me/Fk7ZyvSd",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "서울공예박물관에서 열리는 '에퀴 녹스: 추분_춘분' 전시를 무료로 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "서울공예박물관에서 열리는 '에퀴 녹스: 추분_춘분' 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -1192,9 +1192,9 @@
       "end": "2027-03-14",
       "officialUrl": "https://naver.me/xdpG2xJC",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "대구미술관에서 열리는 '피카소에서 키키 스미스까지-모더니티의 초상' 전시를 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "대구미술관에서 열리는 모더니티의 초상을 다루는 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -1206,9 +1206,9 @@
       "end": "2027-03-21",
       "officialUrl": "https://naver.me/xSF3CLkz",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "노원구 서울시립 북서울미술관에서 열리는 '사운드는 언제나 살아있다' 전시를 무료로 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "노원 서울시립 북서울미술관에서 열리는 '사운드는 언제나 살아있다' 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -1235,9 +1235,9 @@
       "end": "2027-03-21",
       "officialUrl": "https://naver.me/GMmg62Qg",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "한가람미술관에서 열리는 우피치미술관 특별전 '보티첼리 르네상스의 서막을 열다'를 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "한가람미술관에서 열리는 우피치미술관 특별전입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적이고 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -1249,9 +1249,9 @@
       "end": "2027-03-21",
       "officialUrl": "https://naver.me/GFB1lVe8",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "국립현대미술관 과천에서 열리는 '조지아 오키프와 미국 모더니즘' 전시를 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "국립현대미술관 과천에서 열리는 조지아 오키프와 미국 모더니즘 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -1277,9 +1277,9 @@
       "end": "2027-03-28",
       "officialUrl": "https://naver.me/G386wkWC",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "중구 아트조선스페이스에서 열리는 '20세기 사진 거장전: 빛, 시간을 멈추다' 전시를 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "중구 아트조선스페이스에서 열리는 20세기 사진 거장전입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -1333,9 +1333,9 @@
       "end": "2027-03-28",
       "officialUrl": "https://naver.me/GJZXbhVN",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "퐁피두센터 한화에서 열리는 샤갈 전시 '너머의 여정'을 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "퐁피두센터 한화에서 열리는 샤갈 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -1377,9 +1377,9 @@
       "end": "2027-03-28",
       "officialUrl": "https://naver.me/IgJdj1P0",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "서울대학교미술관에서 열리는 '식물이라는 질문: Why Plants?' 전시를 무료로 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "서울대학교미술관에서 열리는 '식물이라는 질문: Why Plants?' 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적이고 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -1391,9 +1391,9 @@
       "end": "2027-03-29",
       "officialUrl": "https://naver.me/59vojYfp",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "제주 서귀포시 포도뮤지엄에서 열리는 '다정한 응시' 전시를 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "제주도 포도뮤지엄에서 열리는 '다정한 응시' 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -1435,9 +1435,9 @@
       "end": "2027-04-11",
       "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=32399",
       "sourceName": "ARTMAP",
-      "summary": "아라리오갤러리에서 열리는 류인 작가의 《이중성》 전시를 통해 예술적 경험을 할 수 있습니다.",
-      "notes": "This is a specific exhibition with a clear title, venue, and dates.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "아라리오갤러리 천안에서 열리는 류인 《이중성》 전시입니다.",
+      "notes": "단일 전시 이벤트이며, 제목과 날짜, 장소가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -1464,9 +1464,9 @@
       "end": "2027-04-11",
       "officialUrl": "https://naver.me/GFB17nJb",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "서초구 예술의전당 서예박물관에서 열리는 '미라, 봉인 된 신' 전시를 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "예술의전당 서예박물관에서 열리는 '미라, 봉인 된 신' 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -1478,9 +1478,9 @@
       "end": "2027-04-18",
       "officialUrl": "https://naver.me/FQVGsQZy",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "국립중앙박물관에서 열리는 '모던 아트의 탄생_쿤스트하우스 취리히 소장품 특별전'을 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "국립중앙박물관에서 열리는 쿤스트하우스 취리히 소장품 특별전입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -1537,9 +1537,9 @@
       "end": "2027-05-16",
       "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=32354",
       "sourceName": "ARTMAP",
-      "summary": "서울시립미술관 북서울관에서 열리는 《권병준: 내 마음속에 너는》 전시를 감상할 수 있습니다.",
-      "notes": "This is a specific exhibition with a clear title and venue. Dates are missing but it's a valid exhibition. It is a duplicate of item 11 and 13 but with slightly different text, still valid.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "서울시립미술관 북서울관에서 열리는 《권병준: 내 마음속에 너는》 전시입니다.",
+      "notes": "단일 전시 이벤트이며, 제목과 장소가 명확합니다. 날짜는 불명확하나 단일 이벤트성이 강합니다. (중복)",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -1581,9 +1581,9 @@
       "end": "2027-05-30",
       "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=28215",
       "sourceName": "ARTMAP",
-      "summary": "국립중앙박물관에서 열리는 《그리스가 로마에게, 로마가 그리스에게》 전시를 통해 역사와 문화를 탐구할 수 있습니다.",
-      "notes": "This is a specific exhibition with a clear title, venue, and dates.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "국립중앙박물관에서 열리는 《그리스가 로마에게, 로마가 그리스에게》 전시입니다.",
+      "notes": "단일 전시 이벤트이며, 제목과 날짜, 장소가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false,
       "start": "2023-06-15"
     },
@@ -1669,9 +1669,9 @@
       "end": "2027-05-30",
       "officialUrl": "https://naver.me/GMmg62Qg",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "한가람미술관에서 열리는 '모네에서 몬드리안까지' 전시를 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "한가람미술관에서 열리는 모네에서 몬드리안까지의 작품을 조망하는 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적이고 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -1683,9 +1683,9 @@
       "end": "2027-06-09",
       "officialUrl": "https://naver.me/xTTAST1n",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "국립현대미술관 덕수궁에서 열리는 '파리의 이방인' 전시를 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 종료 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "국립현대미술관 덕수궁에서 열리는 '파리의 이방인' 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 종료 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -1705,7 +1705,7 @@
     },
     {
       "title": "과천관 40주년 프로젝트 《빛의 상상들》",
-      "venue": "국립현대미술관과천관",
+      "venue": "국립현대미술관 과천관",
       "area": "경기",
       "region": "경기",
       "category": "exhibition_culture",
@@ -1713,9 +1713,9 @@
       "end": "2027-10-31",
       "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=32414",
       "sourceName": "ARTMAP",
-      "summary": "국립현대미술관 과천관에서 진행되는 40주년 기념 프로젝트 《빛의 상상들》을 관람할 수 있습니다.",
-      "notes": "This is a specific exhibition with a clear title, venue, and dates.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "국립현대미술관 과천관에서 열리는 40주년 기념 프로젝트 《빛의 상상들》 전시입니다.",
+      "notes": "단일 전시 이벤트이며, 제목과 날짜, 장소가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -1757,9 +1757,9 @@
       "end": "2027-12-16",
       "officialUrl": "https://popga.co.kr/content/magazine/675",
       "sourceName": "Popga Magazine",
-      "summary": "더현대 서울에서 열리는 신인감독 김연경2 팝업의 예약, 현장 대기, 체험 및 운영 시간 정보를 제공합니다.",
-      "notes": "단일 팝업 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 날짜는 텍스트에서 추정 가능합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "더현대 서울에서 열리는 신인감독 김연경2 팝업 스토어 정보입니다.",
+      "notes": "단일 팝업 스토어이며, 제목이 구체적입니다. 날짜는 불명확하나 팝업 성격이 강합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -1770,9 +1770,9 @@
       "category": "exhibition_culture",
       "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=31882",
       "sourceName": "ARTMAP",
-      "summary": "서울시립미술관 남서울미술관에서 열리는 권진규 상설전 《권진규의 영원한 집》을 상시 관람할 수 있습니다.",
-      "notes": "This is a specific exhibition with a clear title and venue. Dates are missing but it's a valid exhibition. It is a duplicate of item 15 but with slightly different text, still valid.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "서울시립미술관 남서울미술관에서 열리는 권진규 상설전 《권진규의 영원한 집》입니다.",
+      "notes": "단일 전시 이벤트이며, 제목과 장소가 명확합니다. 날짜는 불명확하나 단일 이벤트성이 강합니다. (중복)",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false,
       "start": "2023-06-01",
       "end": "2027-12-31"
@@ -1787,9 +1787,9 @@
       "end": "2050-10-26",
       "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=31668",
       "sourceName": "ARTMAP",
-      "summary": "이강하미술관에서 열리는 《집 그리고 또 다른 장소들》 전시를 통해 독특한 공간 경험을 할 수 있습니다.",
-      "notes": "This is a specific exhibition with a clear title, venue, and dates.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "이강하미술관에서 열리는 《집 그리고 또 다른 장소들》 전시입니다.",
+      "notes": "단일 전시 이벤트이며, 제목과 날짜, 장소가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -2882,9 +2882,9 @@
       "start": "2026-12-11",
       "officialUrl": "https://popga.co.kr/content/magazine/645",
       "sourceName": "Popga Magazine",
-      "summary": "미라의 신비로운 이야기를 담은 전시를 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "미라의 신비로운 세계를 탐험하는 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 날짜는 불명확하나 전시회 성격이 강합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -3013,8 +3013,8 @@
       "officialUrl": "https://art-map.co.kr/curator/view.php?idx=548",
       "sourceName": "ARTMAP",
       "summary": "예화랑에서 열리는 베니스비엔날레 한국관 건립 30주년 기획전 《30 Years: Passages》입니다.",
-      "notes": "단일 전시 이벤트이며, 공식 정보 페이지입니다. 날짜는 불명확하나 이벤트성이 강합니다.",
-      "lastSeen": "2026-12-31T14:34:08+09:00",
+      "notes": "단일 전시 이벤트이며, 제목이 구체적입니다. 날짜는 불명확하나 단일 이벤트성이 강합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -3676,8 +3676,8 @@
       "officialUrl": "https://art-map.co.kr/curator/view.php?idx=549",
       "sourceName": "ARTMAP",
       "summary": "국내 최대 규모로 열리는 우고 론디노네 개인전 《BURN TO SHINE》입니다.",
-      "notes": "단일 전시 이벤트이며, 공식 정보 페이지입니다. 날짜는 불명확하나 이벤트성이 강합니다.",
-      "lastSeen": "2026-12-31T14:34:08+09:00",
+      "notes": "단일 전시 이벤트이며, 제목이 구체적입니다. 날짜는 불명확하나 단일 이벤트성이 강합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -4007,15 +4007,15 @@
     },
     {
       "title": "읽기의 기술: 종이에서 픽셀로",
-      "venue": "국립현대미술관서울관",
+      "venue": "국립현대미술관 서울관",
       "area": "서울",
       "region": "서울",
       "category": "exhibition_culture",
       "officialUrl": "https://art-map.co.kr/exhibition/view.php?idx=32830",
       "sourceName": "ARTMAP",
-      "summary": "국립현대미술관 서울관에서 열리는 《읽기의 기술: 종이에서 픽셀로》 전시를 통해 새로운 관점을 얻을 수 있습니다.",
-      "notes": "This is a specific exhibition with a clear title and venue. Dates are missing but it's a valid exhibition.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "국립현대미술관 서울관에서 열리는 《읽기의 기술: 종이에서 픽셀로》 전시입니다.",
+      "notes": "단일 전시 이벤트이며, 제목과 장소가 명확합니다. 날짜는 불명확하나 단일 이벤트성이 강합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -4179,12 +4179,12 @@
       "venue": "오디움 박물관",
       "area": "서울/수도권",
       "region": "서울/수도권",
-      "category": "space_experience",
+      "category": "exhibition_culture",
       "officialUrl": "https://www.audeum.org/booking",
       "sourceName": "Ddoing Exhibition Schedule",
-      "summary": "오디움 박물관에서 열리는 '정음: 소리의 여정' 전시를 무료로 관람할 수 있습니다.",
-      "notes": "단일 전시회 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 날짜는 불명확하나 단일 이벤트성이 강합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "오디움 박물관에서 열리는 '정음: 소리의 여정' 전시입니다.",
+      "notes": "단일 전시회이며, 제목이 구체적입니다. 날짜는 불명확하나 전시회 성격이 강합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -4810,9 +4810,9 @@
       "start": "2027-12-02",
       "officialUrl": "https://popga.co.kr/content/magazine/651",
       "sourceName": "Popga Magazine",
-      "summary": "용산 아이파크몰에서 열리는 한국 최초 원화 팝업으로, 사전 예약 없이 대기 및 현장 예약으로 운영됩니다.",
-      "notes": "단일 팝업 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다. 시작 날짜가 명확합니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "용산 아이파크몰에서 열리는 원화 팝업입니다.",
+      "notes": "단일 팝업 스토어이며, 제목이 구체적입니다. 시작 날짜가 명확합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
@@ -4849,9 +4849,9 @@
       "category": "exhibition_culture",
       "officialUrl": "https://popga.co.kr/content/magazine/628",
       "sourceName": "Popga Magazine",
-      "summary": "국립발레단과 유니버설발레단의 호두까기인형 발레 공연 정보를 제공합니다.",
-      "notes": "단일 공연 정보로, 제목이 구체적이며 공식 페이지로 판단됩니다.",
-      "lastSeen": "2027-01-01T14:54:53+09:00",
+      "summary": "국립발레단과 유니버설발레단의 호두까기인형 발레 공연 정보입니다.",
+      "notes": "단일 공연으로 볼 수 있으며, 제목이 구체적입니다. 날짜는 불명확하나 공연 성격이 강합니다.",
+      "lastSeen": "2027-01-02T14:23:02+09:00",
       "seed": false
     },
     {
